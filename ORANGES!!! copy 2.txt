@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>All you need to know about Oranges!! </title>
+</head>
+<body>
+
+
+	<a href= “”http://www.OHMYGODSORANGES.com”>OHMYGODSORANGES</a>
+	
+	<h1> Welcome! </h1>
+
+	<h2> lets talk about oranges. </h2>
+
+	<h3>man, oranges are so cool.<br>do you wanna learn a bunch of useless facts about oranges?  <br> Don’t answer that. Im gonna force you to.</h3>
+
+
+
+	<hr>
+
+	<ol type “I”>
+
+		<li>Did you know that there are close to 600 varieties of oranges? Well, now you do.</li>
+		<li>Brazil is the largest producer of oranges in the world. Close to a third of the oranges come from Brazil. Cool!</li>
+		<li>Did you know that oranges aren’t always orange? Your school lied to you. The government is brainwashing you. Do not trust ANYONE.</li>
+		<li>Brazil’s state flower is the orange tree blossom. Wow!</li>
+		<li>In Ancient Greece, oranges were known as “the golden apple” of the gods. Even divinities enjoy this delicious fruit!</li>
+		<li>oranges aren’t fruits. They are berries.</li>
+	<hr>
+	<img src= “da orange.jpg” alt=“orange” width= “500px” height= “500px”>
+
+</body>
+</html>
+
+
+
+
